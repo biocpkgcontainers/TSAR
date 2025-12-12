@@ -16,6 +16,9 @@ Try executing this chunk by clicking the *Run* button within the chunk or by pla
 rm(list = c("merge_TSA", "TSA_average", "TSA_boxplot", "TSA_compare_plot", "TSA_wells_plot"))
 library("devtools")
 load_all('../../TSARnew') # make sure this should be the directory of TSAR source code
+devtools::document()
+devtools::install()
+library(TSAR)
 
 
 start_time <- Sys.time()
@@ -26,6 +29,9 @@ protein_filter <- NA
 ligand_filter <- NA
 
 analysis_path <- './Analysis'
+
+
+
 ```
 
 ```{r}
@@ -82,7 +88,7 @@ library('svglite')
 # TSA_compare_plotx(normalized_tsa_df,y = "RFU",control_condition = control_ID,show_Tm = T)
 TSA_compare_plot(normalized_tsa_df, control_condition = control_ID,
                            y = "RFU", smoother = "beta",
-                           beta_shape = 4, beta_knots_frac = 0.008)
+                           beta_shape = 4, beta_knots_frac = 0.008, show_Tm = TRUE)
 
 # uncomment the following for plots generation
 
@@ -130,6 +136,9 @@ res_L2 <- TSA_smoother_diagnostics(
 )
 res_L2_df <- as.data.frame(res_L2)
 res_L2_df
+
+```
+```{r}
 
 ```
 

@@ -138,8 +138,8 @@ numerical_Tm <- function(
     <td>Beta Method</td>
   </tr>
   <tr>
-    <td><img src="./demoImgs/gam CuCl2.svg" width="100%" /></td>
-    <td><img src="./demoImgs/beta CuCl2.svg" width="100%" /> </td>
+    <td><img src="./demoImgs/gam CuCl2.png" width="100%" /></td>
+    <td><img src="./demoImgs/beta CuCl2.png" width="100%" /> </td>
   </tr>
  </table>
 
@@ -151,8 +151,8 @@ numerical_Tm <- function(
     <td>Beta Method</td>
   </tr>
   <tr>
-    <td><img src="./demoImgs/gam PF74.svg" width="100%" /></td>
-    <td><img src="./demoImgs/beta PF74.svg" width="100%" /> </td>
+    <td><img src="./demoImgs/gam PF74.png" width="100%" /></td>
+    <td><img src="./demoImgs/beta PF74.png" width="100%" /> </td>
   </tr>
  </table>
 
